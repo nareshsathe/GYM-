@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body {
+        font-size: large;
+        margin: 0px;
+        padding: 0px;
+        background-image: url("img/gym_bg.jpg");
+        color: white;
+    }
+
+    .logo {
+        display: inline-block;
+        position: absolute;
+        left: 9px;
+        top: -11px;
+    }
+
+    .navbar {
+        display: block;
+        width: 33%;
+        margin: 565px;
+        margin-top: 2px;
+        padding: 0%;
+    }
+
+    .navbar li {
+        display: inline;
+        margin: 20px;
+    }
+
+    .search {
+        position: absolute;
+        right: 11px;
+        top: 18px;
+        border: 2px solid white;
+        border-radius: 5px;
+        display: inline-block;
+        width: 230px;
+    }
+
+    .navbar ul li a {
+        color: white;
+        font-size: large;
+        text-decoration: none;
+    }
+
+    .navbar ul li a:hover,
+    .navbar ul li a:active {
+        text-decoration: underline;
+        color: blue;
+    }
+
+    .continer {
+        float: right;
+        position: absolute;
+        right: 165px;
+        top: 128px;
+        border: 5px solid white;
+        border-radius: 30px;
+        padding: 46px;
+        width: 356px;
+        height: 429px;
+    }
+
+    .form {
+        padding: 6px;
+        margin-top: -40px;
+    }
+
+    .input {
+        border-radius: 50px;
+        padding: 12px;
+        margin-top: 19px;
+        padding-right: 114px;
+    }
+
+    .btn {
+        border-radius: 20px;
+        padding: 6px;
+        margin: 19px;
+    }
+
+    .bu {
+        border-radius: 15px;
+        padding: 13px;
+        margin: -28px;
+        margin-left: 92px;
+
+    }
+
+    .navbar ul li::first-letter{
+        color: aqua;  
+    }
+    .navbar ul li::first-child(){
+        color: red;
+    }
+    
+</style>
+
+<body>
+    <header class="hearder">
+        <div class="logo">
+            <h3>SatheFitness</h3>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Detail</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+        </nav>
+        <div class="search">
+            <label for="search">Search : </label>
+        </div>
+    </header>
+    <div class="continer">
+        <h1 class="head">Join the best gym in Mhasawad</h1>
+        <form action="noaction.php">
+            <div class="form">
+                <input class="input" type="text" name="" placeholder="Enter your name : ">
+                <input class="input" type="text" name="" placeholder="Enter your area : ">
+                <input class="input" type="text" name="" placeholder="Enter your age : ">
+                <input class="input" type="text" name="" placeholder="Enter your number : ">
+            </div>
+            <div class="btn">
+                <button class="bu">Submit</button>
+            </div>
+        </form>
+       
+    </div>
+</body>
+
+</html>
